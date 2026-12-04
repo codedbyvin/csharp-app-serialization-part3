@@ -5,9 +5,9 @@ This is a C# Windows Forms App that saves contact details of a user to an .xml l
 ## Features
 * Captures contact details of a user via textboxes.
 * `Contact object` is created to wrap the user inputs together. 
-* Serializes the `Contact object` to an .xml file using `Xml Serializer` and `FileStream` objects via clicking the **Serialize** button.
+* Serializes the `Contact object` to an .xml file using `Xml Serializer` and `FileStream` objects via clicking the **Save Data** button.
 * Deserialize the serialized objects from the local file to live objects in the memory using the `.Deserialize()` method and the `FileStream` object.
-* Clicking the **Deserialize** button displays the reconstructed objects on a rich textbox.
+* Clicking the **Load Data** button displays the reconstructed objects on a rich textbox.
 
 ## Tech Stack
 * **Language:** C#
